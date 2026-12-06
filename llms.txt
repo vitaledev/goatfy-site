@@ -1,0 +1,26 @@
+# GoatFy
+
+> GoatFy: agência digital de vídeo, social media, web e automação com IA, com sede no Brasil e atuação na América do Norte, Europa, Austrália e Brasil.
+
+A GoatFy é uma agência digital com sede no Brasil (CNPJ 51.679.817/0001-79). Mais de 10.000 vídeos produzidos em 8 anos de experiência da equipe, mais de 120 clientes atendidos pelos sócios, atuação no Brasil, América do Norte, Europa e Austrália. Atende em português, inglês e espanhol.
+
+## Serviços
+
+- **Vídeo**: É daqui que saíram os mais de 10 mil. Edição para redes, YouTube e anúncio, com ritmo de quem sabe que o primeiro segundo decide.
+- **Marketing e social media**: Planejamento, roteiro, criação e publicação, para sua marca aparecer toda semana e não só quando sobra tempo.
+- **Web e programação**: Páginas rápidas, fáceis de atualizar e feitas para converter. Quando precisa, sistema sob medida.
+- **Automação com IA**: Atendimento, rotinas e integrações com IA para tirar do seu time o trabalho que uma máquina faz melhor.
+
+## Páginas
+
+- [Página inicial (português)](https://goatfyagency.com/): serviços, portfólio, história, processo e FAQ
+- [Home page (English)](https://goatfyagency.com/en/)
+- [Página de inicio (español)](https://goatfyagency.com/es/)
+- [Política de privacidade](https://goatfyagency.com/privacidade/)
+- [Conteúdo completo para IAs](https://goatfyagency.com/llms-full.txt): todos os textos do site em um arquivo
+
+## Contato
+
+- E-mail: agnaldotgt@gmail.com
+- WhatsApp: +5544997454913
+- Orçamento: formulário na seção de contato da página inicial
