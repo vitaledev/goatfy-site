@@ -28,15 +28,15 @@
     <loc>https://goatfyagency.com/portfolio/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/portfolio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/work/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/portafolio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/portfolio/"/>
   </url>
   <url>
-    <loc>https://goatfyagency.com/en/portfolio/</loc>
+    <loc>https://goatfyagency.com/en/work/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/portfolio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/work/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/portafolio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/portfolio/"/>
   </url>
@@ -44,9 +44,105 @@
     <loc>https://goatfyagency.com/es/portafolio/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/portfolio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/work/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/portafolio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/servicos/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/servicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/servicos/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/en/services/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/servicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/servicos/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/es/servicios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/servicos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/servicios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/servicos/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/historia/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/historia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/story/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/historia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/historia/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/en/story/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/historia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/story/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/historia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/historia/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/es/historia/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/historia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/story/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/historia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/historia/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/processo/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/processo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/process/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/proceso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/processo/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/en/process/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/processo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/process/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/proceso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/processo/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/es/proceso/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/processo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/process/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/proceso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/processo/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/perguntas-frequentes/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/perguntas-frequentes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/preguntas-frecuentes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/perguntas-frequentes/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/en/faq/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/perguntas-frequentes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/preguntas-frecuentes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/perguntas-frequentes/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/es/preguntas-frecuentes/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/perguntas-frequentes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/preguntas-frecuentes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/perguntas-frequentes/"/>
   </url>
   <url>
     <loc>https://goatfyagency.com/privacidade/</loc>

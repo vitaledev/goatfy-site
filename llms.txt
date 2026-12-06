@@ -14,6 +14,7 @@ A GoatFy é uma agência digital com sede no Brasil (CNPJ 51.679.817/0001-79). M
 ## Páginas
 
 - [Página inicial (português)](https://goatfyagency.com/): serviços, portfólio, história, processo e FAQ
+- [Portfólio](https://goatfyagency.com/portfolio/), [Serviços](https://goatfyagency.com/servicos/), [Nossa história](https://goatfyagency.com/historia/), [Nosso processo](https://goatfyagency.com/processo/) e [Perguntas frequentes](https://goatfyagency.com/perguntas-frequentes/)
 - [Home page (English)](https://goatfyagency.com/en/)
 - [Página de inicio (español)](https://goatfyagency.com/es/)
 - [Política de privacidade](https://goatfyagency.com/privacidade/)
