@@ -25,6 +25,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/"/>
   </url>
   <url>
+    <loc>https://goatfyagency.com/portfolio/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/portafolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/en/portfolio/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/portafolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://goatfyagency.com/es/portafolio/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goatfyagency.com/en/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://goatfyagency.com/es/portafolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goatfyagency.com/portfolio/"/>
+  </url>
+  <url>
     <loc>https://goatfyagency.com/privacidade/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://goatfyagency.com/privacidade/"/>
