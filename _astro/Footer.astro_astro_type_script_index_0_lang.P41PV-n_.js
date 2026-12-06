@@ -1,0 +1,1 @@
+import{i as e}from"./motion.BrrK84Cl.js";document.querySelector(`[data-rd-topo]`)?.addEventListener(`click`,t=>{t.preventDefault(),e(0);let n=document.getElementById(`conteudo`)??document.body;n.hasAttribute(`tabindex`)||n.setAttribute(`tabindex`,`-1`),n.focus({preventScroll:!0})});
