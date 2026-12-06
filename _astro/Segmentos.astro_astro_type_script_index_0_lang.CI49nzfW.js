@@ -1,0 +1,1 @@
+import{c as e,t}from"./motion.CKJrViZC.js";for(let n of document.querySelectorAll(`[data-sg]`)){let{reduced:r}=t();if(r)continue;let i=n.querySelectorAll(`[data-sg-nome]`);e.from(i,{yPercent:60,autoAlpha:0,duration:.7,ease:`expo.out`,stagger:.05,scrollTrigger:{trigger:n.querySelector(`[data-sg-lista]`),start:`top 80%`,once:!0}})}
