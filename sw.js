@@ -4,7 +4,7 @@
  * e o decodificador Draco aqui (Cache Storage) e nas próximas visitas não baixa de novo.
  * Cache primeiro, só para /models/ e /draco/. Ao trocar o modelo, aumente VERSAO.
  */
-const VERSAO = 'goatfy-3d-v2';
+const VERSAO = 'goatfy-3d-v3';
 const BASE = new URL('./', self.location).pathname; // pasta onde o sw.js está (respeita o prefixo /goatfy-site/)
 const ARQUIVOS = [
   'models/goatfy-animado.glb',
