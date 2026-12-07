@@ -65,4 +65,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://goatfyagency.com/sitemap.xml
+Sitemap: https://vitaledev.github.io/sitemap.xml

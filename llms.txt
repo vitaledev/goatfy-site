@@ -13,12 +13,12 @@ A GoatFy é uma agência digital com sede no Brasil (CNPJ 51.679.817/0001-79). M
 
 ## Páginas
 
-- [Página inicial (português)](https://goatfyagency.com/): serviços, portfólio, história, processo e FAQ
-- [Portfólio](https://goatfyagency.com/portfolio/), [Serviços](https://goatfyagency.com/servicos/), [Nossa história](https://goatfyagency.com/historia/), [Nosso processo](https://goatfyagency.com/processo/) e [Perguntas frequentes](https://goatfyagency.com/perguntas-frequentes/)
-- [Home page (English)](https://goatfyagency.com/en/)
-- [Página de inicio (español)](https://goatfyagency.com/es/)
-- [Política de privacidade](https://goatfyagency.com/privacidade/)
-- [Conteúdo completo para IAs](https://goatfyagency.com/llms-full.txt): todos os textos do site em um arquivo
+- [Página inicial (português)](https://vitaledev.github.io/goatfy-site/): serviços, portfólio, história, processo e FAQ
+- [Portfólio](https://vitaledev.github.io/goatfy-site/portfolio/), [Serviços](https://vitaledev.github.io/goatfy-site/servicos/), [Nossa história](https://vitaledev.github.io/goatfy-site/historia/), [Nosso processo](https://vitaledev.github.io/goatfy-site/processo/) e [Perguntas frequentes](https://vitaledev.github.io/goatfy-site/perguntas-frequentes/)
+- [Home page (English)](https://vitaledev.github.io/goatfy-site/en/)
+- [Página de inicio (español)](https://vitaledev.github.io/goatfy-site/es/)
+- [Política de privacidade](https://vitaledev.github.io/goatfy-site/privacidade/)
+- [Conteúdo completo para IAs](https://vitaledev.github.io/llms-full.txt): todos os textos do site em um arquivo
 
 ## Contato
 

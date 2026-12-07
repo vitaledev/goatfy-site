@@ -1,6 +1,6 @@
 # GoatFy (Português)
 
-Página: https://goatfyagency.com/
+Página: https://vitaledev.github.io/goatfy-site/
 
 > GoatFy: agência digital de vídeo, social media, web e automação com IA, com sede no Brasil e atuação na América do Norte, Europa, Austrália e Brasil.
 
@@ -108,7 +108,7 @@ O contrato funciona como um compromisso de fidelidade por um período combinado 
 
 # GoatFy (English)
 
-Página: https://goatfyagency.com/en/
+Página: https://vitaledev.github.io/goatfy-site/en/
 
 > GoatFy: digital agency for video, social media, web and AI automation, headquartered in Brazil and working across North America, Europe, Australia and Brazil.
 
@@ -216,7 +216,7 @@ The contract works as a loyalty commitment for a period agreed between both part
 
 # GoatFy (Español)
 
-Página: https://goatfyagency.com/es/
+Página: https://vitaledev.github.io/goatfy-site/es/
 
 > GoatFy: agencia digital de video, redes sociales, web y automatización con IA, con sede en Brasil y presencia en Norteamérica, Europa, Australia y Brasil.
 
@@ -330,4 +330,4 @@ El contrato funciona como un compromiso de fidelidad por un período acordado en
 - Atuação: Brasil, América do Norte, Europa e Austrália
 - E-mail: agnaldotgt@gmail.com
 - WhatsApp: +5544997454913
-- Site: https://goatfyagency.com/
+- Site: https://vitaledev.github.io/goatfy-site/
