@@ -2,9 +2,11 @@
  * Cache do mascote 3D (pedido de Agnaldo, 06/12/2026).
  * O GitHub Pages não deixa configurar cabeçalhos de cache, então o navegador guarda o modelo
  * e o decodificador Draco aqui (Cache Storage) e nas próximas visitas não baixa de novo.
- * Cache primeiro, só para /models/ e /draco/. Ao trocar o modelo, aumente VERSAO.
+ * Cache primeiro para /models/, /draco/ e, desde 07/12/2026, /tunel/ (miniaturas da capa da História) e as logos de
+ * /portfolio/marcas/: a home baixa tudo isso no carregamento inicial e a capa da História abre sem rede.
+ * Ao trocar o modelo ou as miniaturas, aumente VERSAO.
  */
-const VERSAO = 'goatfy-3d-v5';
+const VERSAO = 'goatfy-3d-v6';
 const BASE = new URL('./', self.location).pathname; // pasta onde o sw.js está (respeita o prefixo /goatfy-site/)
 const ARQUIVOS = [
   'models/goatfy-animado.glb',
@@ -37,7 +39,8 @@ self.addEventListener('fetch', (evento) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  if (!url.pathname.startsWith(BASE + 'models/') && !url.pathname.startsWith(BASE + 'draco/')) return;
+  const guardar = ['models/', 'draco/', 'tunel/', 'portfolio/marcas/'].some((p) => url.pathname.startsWith(BASE + p));
+  if (!guardar) return;
   evento.respondWith(
     caches.open(VERSAO).then((cache) =>
       cache.match(req).then(
